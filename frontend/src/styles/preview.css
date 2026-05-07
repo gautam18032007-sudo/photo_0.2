@@ -1,0 +1,75 @@
+.preview-container {
+  width: 100%;
+  max-width: 100%;
+}
+
+.preview-wrapper {
+  position: relative;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  border: 1px solid rgba(59, 208, 135, 0.2);
+}
+
+.preview-wrapper.audio {
+  min-height: 100px;
+  flex-direction: column;
+}
+
+.preview-image,
+.preview-video {
+  max-width: 100%;
+  max-height: 500px;
+  object-fit: contain;
+  display: block;
+}
+
+.preview-audio {
+  width: 100%;
+  padding: 20px;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 92, 56, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.remove-btn:hover {
+  background: #ff5c38;
+  transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+  .preview-wrapper {
+    min-height: 200px;
+  }
+
+  .preview-image,
+  .preview-video {
+    max-height: 300px;
+  }
+
+  .remove-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+}

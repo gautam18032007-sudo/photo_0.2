@@ -1,0 +1,148 @@
+.editor-canvas-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--surface, #1a1a2e);
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid var(--rim, rgba(255,255,255,0.08));
+  height: 100%;
+}
+
+.canvas-toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--ink, #0f0f1a);
+  border-radius: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  border: 1px solid var(--rim, rgba(255,255,255,0.06));
+}
+
+.toolbar-group {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.toolbar-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--rim, rgba(255,255,255,0.1));
+}
+
+.canvas-btn {
+  padding: 6px 10px;
+  background: var(--surface2, #252538);
+  color: var(--txt2, #a0a0b0);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: inherit;
+}
+
+.canvas-btn:hover {
+  background: var(--jade, #00e87a);
+  color: var(--ink, #0f0f1a);
+  transform: translateY(-1px);
+  border-color: var(--jade, #00e87a);
+}
+
+.canvas-btn:active {
+  transform: translateY(0);
+}
+
+.canvas-btn.delete-btn:hover {
+  background: var(--coral, #ff5f57);
+  border-color: var(--coral, #ff5f57);
+  color: #fff;
+}
+
+.canvas-btn.danger-btn:hover {
+  background: var(--coral, #ff5f57);
+  border-color: var(--coral, #ff5f57);
+  color: #fff;
+}
+
+.canvas-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--ink2, #0a0a12);
+  border: 1px solid var(--rim, rgba(255,255,255,0.06));
+  border-radius: 8px;
+  overflow: hidden;
+  flex: 1;
+  min-height: 300px;
+  position: relative;
+}
+
+.fabric-canvas {
+  background: #1a1a2e;
+  display: block;
+  margin: auto;
+  cursor: default;
+}
+
+.canvas-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--ink, #0f0f1a);
+  border-radius: 8px;
+  font-size: 11px;
+  color: var(--txt3, #6a6a7a);
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 1px solid var(--rim, rgba(255,255,255,0.06));
+}
+
+.canvas-zoom {
+  color: var(--jade, #00e87a);
+  font-weight: 600;
+}
+
+.canvas-objects {
+  color: var(--sky, #38c4ff);
+}
+
+.canvas-size {
+  color: var(--txt2, #a0a0b0);
+}
+
+.canvas-hint {
+  margin-left: auto;
+}
+
+@media (max-width: 768px) {
+  .editor-canvas-wrapper {
+    padding: 8px;
+  }
+  .canvas-toolbar {
+    padding: 6px;
+    gap: 4px;
+  }
+  .toolbar-divider {
+    display: none;
+  }
+  .canvas-btn {
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  .canvas-info {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+  .canvas-hint {
+    display: none;
+  }
+}
+
