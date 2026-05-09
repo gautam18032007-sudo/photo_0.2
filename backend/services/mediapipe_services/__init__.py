@@ -1,0 +1,1 @@
+# Mediapipe integration points (placeholder).

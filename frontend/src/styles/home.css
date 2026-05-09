@@ -1,0 +1,56 @@
+.clock-system-page { min-height: 100vh; position: relative; z-index: 1; }
+.clock-hero { min-height: 100vh; display: grid; grid-template-columns: minmax(320px, .9fr) minmax(360px, 1.1fr); gap: clamp(24px, 5vw, 80px); align-items: center; padding: 112px clamp(18px, 6vw, 96px) 48px; }
+.hero-copy-shell, .hero-dial-shell { border-radius: 24px; }
+.hero-copy-shell { padding: clamp(24px, 4vw, 56px); overflow: hidden; }
+.hero-copy-shell::after { content:""; position:absolute; inset: 22px; border: 1px solid rgba(255,255,255,.055); border-radius: 18px; pointer-events:none; }
+.glass-pill { display: inline-flex; align-items: center; gap: 8px; color: #fff; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.045); border-radius: 999px; padding: 8px 12px; font-size: 11px; letter-spacing: .18em; font-weight: 700; margin-bottom: 24px; }
+.hero-copy-shell h1 { font-size: clamp(48px, 7vw, 108px); line-height: .92; font-weight: 300; letter-spacing: -.07em; max-width: 760px; }
+.hero-copy-shell h1 span { display:block; color: rgba(255,255,255,.64); }
+.hero-copy-shell p { max-width: 620px; margin: 24px 0 0; color: var(--muted); font-size: clamp(15px, 1.4vw, 18px); line-height: 1.75; font-weight: 300; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.glass-btn { min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.045); color: #fff; cursor: pointer; transition: .25s ease; box-shadow: inset 0 1px 0 rgba(255,255,255,.08); }
+.glass-btn.primary { background: linear-gradient(180deg, rgba(255,255,255,.2), rgba(255,255,255,.065)); border-color: rgba(255,255,255,.26); }
+.glass-btn:hover { transform: translateY(-2px); border-color: rgba(255,255,255,.34); box-shadow: 0 0 28px rgba(255,255,255,.11); }
+.hero-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 38px; }
+.hero-metrics div { border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 14px; background: rgba(255,255,255,.035); }
+.hero-metrics strong { display:block; font-size: 28px; font-weight: 300; letter-spacing: -.04em; }
+.hero-metrics small { color: var(--muted-2); font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
+.hero-dial-shell { min-height: min(78vh, 760px); display: grid; place-items: center; overflow: hidden; }
+.instrument-section { padding: 40px clamp(18px, 6vw, 96px); }
+.section-kicker { color: var(--muted-2); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; margin-bottom: 16px; }
+.instrument-card-grid { display:grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.instrument-card { border-radius: 18px; padding: 24px; min-height: 240px; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; }
+.instrument-card span { color: var(--muted-2); letter-spacing: .18em; font-size: 12px; }
+.instrument-card h3 { font-size: 24px; font-weight: 300; letter-spacing: -.04em; }
+.instrument-card p { color: var(--muted); line-height: 1.6; font-size: 14px; }
+.tools-band { display:grid; grid-template-columns: 340px 1fr; gap: 24px; align-items:start; padding-bottom: 80px; }
+.tools-band h2 { font-weight: 300; letter-spacing: -.05em; font-size: clamp(32px, 4vw, 64px); }
+.tool-pills { display:flex; flex-wrap:wrap; gap: 10px; }
+.tool-pills button { border:1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04); color:#fff; border-radius:999px; padding:12px 16px; }
+.calibration-dial { position: relative; width: min(72vw, 620px); aspect-ratio: 1; border-radius: 999px; display: grid; place-items: center; filter: drop-shadow(0 0 46px rgba(255,255,255,.08)); }
+.calibration-dial.compact { width: min(78vw, 360px); }
+.dial-ring { position:absolute; border-radius:50%; border: 1px solid rgba(255,255,255,.12); box-shadow: inset 0 0 28px rgba(255,255,255,.035), 0 0 32px rgba(255,255,255,.035); }
+.dial-ring-outer { inset: 0; border-color: rgba(255,255,255,.24); }
+.dial-ring-mid { inset: 12%; }
+.dial-ring-inner { inset: 27%; border-style: dashed; }
+.dial-crosshair { position:absolute; background: linear-gradient(90deg, transparent, rgba(255,255,255,.2), transparent); opacity:.72; }
+.dial-crosshair-x { width: 118%; height: 1px; top: 50%; left: -9%; }
+.dial-crosshair-y { height: 118%; width: 1px; left: 50%; top: -9%; background: linear-gradient(to bottom, transparent, rgba(255,255,255,.2), transparent); }
+.dial-ticks { position:absolute; inset: 4%; border-radius: 999px; }
+.dial-tick { position:absolute; left:50%; top: 0; width: 1px; height: 8%; transform-origin: 0 calc((min(72vw, 620px) * .46)); background: rgba(255,255,255,.22); }
+.dial-tick.major { height: 12%; background: rgba(255,255,255,.58); }
+.dial-labels { position:absolute; inset: 13%; border-radius:999px; }
+.dial-label { position:absolute; left: calc(50% - 28px); top: 0; width: 56px; text-align:center; transform-origin: 50% calc((min(72vw, 620px) * .37)); color: rgba(255,255,255,.58); font-size: 10px; letter-spacing: .16em; }
+.dial-core { position:absolute; width: 34%; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; border:1px solid rgba(255,255,255,.2); background: radial-gradient(circle, rgba(255,255,255,.1), rgba(255,255,255,.025)); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 0 50px rgba(255,255,255,.1); }
+.dial-core-hex { position:absolute; inset: 19%; clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0 50%); border: 1px solid rgba(255,255,255,.14); background: rgba(0,0,0,.12); }
+.dial-core-dot { width: 10px; height: 10px; border-radius:50%; background:#fff; box-shadow: 0 0 28px rgba(255,255,255,.8); }
+.dial-core small { position:absolute; top: 62%; color: var(--muted-2); font-size: 9px; letter-spacing: .18em; }
+.dial-core strong { position:absolute; bottom: 18%; font-size: 17px; letter-spacing: .08em; font-weight: 500; }
+.dial-readout { position:absolute; border:1px solid rgba(255,255,255,.1); background: rgba(0,0,0,.36); backdrop-filter: blur(12px); border-radius: 999px; padding: 6px 10px; color: rgba(255,255,255,.62); font-size: 10px; letter-spacing:.12em; }
+.readout-a { top: 13%; right: 10%; } .readout-b { bottom: 14%; left: 7%; } .readout-c { bottom: 22%; right: 6%; }
+.dial-spin-slow { animation: spin 44s linear infinite; }
+.dial-spin-reverse { animation: spinReverse 64s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes spinReverse { to { transform: rotate(-360deg); } }
+@media (max-width: 1024px) { .clock-hero { grid-template-columns: 1fr; padding-top: 96px; } .instrument-card-grid { grid-template-columns: repeat(2, 1fr); } .tools-band { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .clock-hero { padding-inline: 14px; } .hero-metrics { grid-template-columns: 1fr; } .instrument-card-grid { grid-template-columns: 1fr; } .calibration-dial { width: min(92vw, 440px); } .hero-dial-shell { min-height: 480px; } }

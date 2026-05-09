@@ -1,0 +1,1 @@
+# Image processing orchestration (placeholder).
